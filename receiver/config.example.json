@@ -1,0 +1,38 @@
+{
+  "client_token": "GENERATE_WITH_CLI_NOT_A_USABLE_SECRET_01",
+  "admin_token": "GENERATE_WITH_CLI_NOT_A_USABLE_SECRET_02",
+  "data_dir": "/data",
+  "allowed_origins": [
+    "http://127.0.0.1:6806"
+  ],
+  "saved_retention_days": 7,
+  "accounts": [
+    {
+      "source_id": "example_account_a",
+      "name": "我的收集号",
+      "app_id": "REPLACE_WITH_APPID_A",
+      "recipient_id": "REPLACE_WITH_ORIGINAL_ID_A",
+      "callback_token": "REPLACE_WITH_RANDOM_CALLBACK_TOKEN_A",
+      "encoding_aes_key": "REPLACE_WITH_43_CHARACTER_ENCODING_AES_KEY",
+      "app_secret": null,
+      "encryption": "aes",
+      "media_permission": "unknown"
+    },
+    {
+      "source_id": "example_account_b",
+      "name": "我的随记号",
+      "app_id": "REPLACE_WITH_APPID_B",
+      "recipient_id": "REPLACE_WITH_ORIGINAL_ID_B",
+      "callback_token": "REPLACE_WITH_RANDOM_CALLBACK_TOKEN_B",
+      "encoding_aes_key": "REPLACE_WITH_43_CHARACTER_ENCODING_AES_KEY",
+      "app_secret": null,
+      "encryption": "aes",
+      "media_permission": "unknown"
+    }
+  ],
+  "allow_loopback_origins": true,
+  "transcription_enabled": false,
+  "transcription_model_dir": "/models/sensevoice-small-int8",
+  "transcription_timeout_seconds": 120,
+  "transcription_max_audio_seconds": 60
+}

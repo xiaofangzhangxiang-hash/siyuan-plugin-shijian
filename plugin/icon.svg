@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">拾简</title>
+  <desc id="desc">两张纸页落入同一收集槽，表示多个来源统一整理。</desc>
+  <rect width="160" height="160" rx="36" fill="#246C73"/>
+  <g fill="none" stroke="#FAFCFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M57 80V39h43l15 15v28"/>
+    <path d="M99 39v17h16"/>
+    <path d="M42 86V55h15" opacity=".63"/>
+    <path d="M73 70h24M73 84h17"/>
+    <path d="M32 91h26l9 15h26l9-15h26v30a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8V91Z"/>
+  </g>
+  <circle cx="42" cy="40" r="5" fill="#8BD4D5"/>
+</svg>

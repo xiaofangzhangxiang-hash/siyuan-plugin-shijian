@@ -1,0 +1,19 @@
+{
+  "client_token": "GENERATE_WITH_PREPARE_NOT_A_USABLE_SECRET_01",
+  "admin_token": "GENERATE_WITH_PREPARE_NOT_A_USABLE_SECRET_02",
+  "allow_loopback_origins": true,
+  "allowed_origins": [],
+  "image_media_enabled": false,
+  "accounts": [
+    {
+      "source_id": "my_personal_inbox",
+      "name": "我的公众号",
+      "app_id": "REPLACE_WITH_YOUR_APPID",
+      "recipient_id": "REPLACE_WITH_YOUR_ORIGINAL_ID",
+      "callback_token": "GENERATE_RANDOM_CALLBACK_TOKEN",
+      "encoding_aes_key": "REPLACE_WITH_43_CHARACTER_ENCODING_AES_KEY",
+      "encryption": "aes",
+      "media_permission": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "shijian-cloudbase-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "check": "node --check lib/store.mjs && node --check lib/api.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@cloudbase/node-sdk": "4.2.1",
+    "wechat-crypto": "0.0.2",
+    "fast-xml-parser": "5.12.1"
+  },
+  "overrides": {
+    "@cloudbase/node-sdk": {
+      "axios": "0.35.0"
+    }
+  }
+}

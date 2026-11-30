@@ -1,0 +1,12 @@
+# Explicit opt-in; verified model files are supplied separately, mounted read-only.
+services:
+  receiver:
+    build:
+      context: .
+      dockerfile: Dockerfile.asr
+    image: shijian-receiver:0.2.0-asr
+    mem_limit: 1536m
+    memswap_limit: 1536m
+    cpus: 1.0
+    volumes:
+      - ${SHIJIAN_MODEL_DIR:?Set the absolute, verified model directory}:/models/sensevoice-small-int8:ro

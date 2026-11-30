@@ -1,0 +1,26 @@
+{
+  "name": "siyuan-plugin-shijian",
+  "author": "johnnysevn",
+  "url": "https://github.com/xiaofangzhangxiang-hash/siyuan-plugin-shijian",
+  "version": "0.2.1",
+  "minAppVersion": "3.8.12",
+  "settingsWindow": true,
+  "disabledInPublish": true,
+  "backends": ["windows", "linux", "darwin", "docker"],
+  "frontends": ["desktop", "desktop-window", "browser-desktop"],
+  "displayName": {
+    "default": "拾简",
+    "zh-CN": "拾简"
+  },
+  "description": {
+    "default": "Self-hosted WeChat inbox for SiYuan",
+    "zh-CN": "自建、多公众号的私人内容收集箱"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": ["微信", "收集箱", "自建", "多公众号"]
+}

@@ -1,0 +1,15 @@
+.venv*
+__pycache__
+.pytest_cache
+tests
+config
+*.sqlite*
+*.log
+
+.smoke/
+
+**/*.onnx
+**/tokens.txt
+**/__pycache__
+**/*.pyc
+artifacts

@@ -1,0 +1,28 @@
+{
+  "name": "siyuan-plugin-shijian",
+  "version": "0.2.1",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "build": "vite build && node scripts/package.mjs",
+    "format": "prettier --write \"src/**/*.{ts,svelte,css}\" \"tests/**/*.ts\" \"scripts/*.mjs\" \"*.json\"",
+    "format:check": "prettier --check \"src/**/*.{ts,svelte,css}\" \"tests/**/*.ts\" \"scripts/*.mjs\" \"*.json\""
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.3.0",
+    "@types/node": "26.4.0",
+    "linkedom": "0.18.15",
+    "prettier": "3.10.1",
+    "prettier-plugin-svelte": "4.2.0",
+    "siyuan": "1.2.9",
+    "svelte": "5.57.0",
+    "svelte-check": "4.7.6",
+    "typescript": "6.0.3",
+    "vite": "8.2.4"
+  },
+  "dependencies": {
+    "fflate": "0.8.3"
+  }
+}
